@@ -1,4 +1,4 @@
-# شيروتي القاهرة | Cerutti Cairo – منيو رقمي
+# شيروتي القاهرة | Cerutte Cairo – منيو رقمي
 
 موقع ثابت: `index.html` وفولدر `images`. مفيش أي build.
 
